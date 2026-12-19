@@ -1,5 +1,55 @@
-// Contact details shared by the site; kept in sync with the mobile app.
-export const SUPPORT_EMAIL = 'siddharthhandler@gmail.com';
+// Contact & social details shared across the site.
+export const SUPPORT_EMAIL = 'siddharthgauri.apps@outlook.com';
+export const DEVELOPER_NAME = 'Siddharth Gauri';
+export const PLAY_STORE_URL =
+  'https://play.google.com/store/apps/details?id=com.qrvault.com';
+
+export type FollowLinkId =
+  | 'x'
+  | 'linkedin'
+  | 'facebook'
+  | 'instagram'
+  | 'email'
+  | 'play';
+
+export const FOLLOW_LINKS: {
+  id: FollowLinkId;
+  label: string;
+  href: string;
+  external: boolean;
+}[] = [
+  { id: 'x', label: 'X', href: 'https://x.com/infosiddjain', external: true },
+  {
+    id: 'linkedin',
+    label: 'LinkedIn',
+    href: 'https://www.linkedin.com/in/infosiddjain/',
+    external: true,
+  },
+  {
+    id: 'facebook',
+    label: 'Facebook',
+    href: 'https://www.facebook.com/infosiddjain',
+    external: true,
+  },
+  {
+    id: 'instagram',
+    label: 'Instagram',
+    href: 'https://www.instagram.com/infosiddjain/',
+    external: true,
+  },
+  {
+    id: 'email',
+    label: 'Email',
+    href: `mailto:${SUPPORT_EMAIL}`,
+    external: false,
+  },
+  {
+    id: 'play',
+    label: 'Google Play',
+    href: 'https://play.google.com/store/apps/developer?id=Siddharth+Gauri',
+    external: true,
+  },
+];
 
 export const NAV_LINKS = [
   { href: '/', label: 'Home' },

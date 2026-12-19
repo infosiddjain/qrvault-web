@@ -3,7 +3,7 @@ import { Inter, Playfair_Display } from 'next/font/google';
 import './globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import { SITE_NAME, SITE_URL, SUPPORT_EMAIL } from '@/components/site';
+import { FOLLOW_LINKS, SITE_NAME, SITE_URL, SUPPORT_EMAIL } from '@/components/site';
 
 const sans = Inter({ subsets: ['latin'], variable: '--font-sans' });
 const display = Playfair_Display({
@@ -63,6 +63,7 @@ const JSON_LD = {
       url: SITE_URL,
       logo: `${SITE_URL}/icon.svg`,
       email: SUPPORT_EMAIL,
+      sameAs: FOLLOW_LINKS.filter(link => link.external).map(link => link.href),
     },
     {
       '@type': 'WebSite',

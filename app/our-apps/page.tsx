@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import type { IconType } from 'react-icons';
 import {
+  IoQrCodeOutline,
   IoNotificationsOutline,
   IoChatbubbleEllipsesOutline,
   IoBriefcaseOutline,
@@ -11,16 +12,18 @@ import {
   IoLogoGooglePlaystore,
 } from 'react-icons/io5';
 import PageHero from '@/components/PageHero';
+import { PLAY_STORE_URL } from '@/components/site';
 import { pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Our apps',
   description:
-    'Discover more Android apps from the team behind QR Vault, including Silent Reminder, CpuKit, Calculator Zip and Math Adventure, all on Google Play.',
+    'Discover Android apps by Siddharth Gauri, including QR Vault, Silent Reminder, CpuKit, Calculator Zip and Math Adventure, all on Google Play.',
   path: '/our-apps',
 });
 
 const APPS: { name: string; desc: string; icon: IconType; url: string }[] = [
+  { name: 'QR Vault', desc: 'Create, organise and password-protect your QR codes', icon: IoQrCodeOutline, url: PLAY_STORE_URL },
   { name: 'Silent Reminder', desc: 'Silent reminders with vibration alerts', icon: IoNotificationsOutline, url: 'https://play.google.com/store/apps/details?id=com.silentreminder' },
   { name: 'Pickup VibeLines', desc: 'Fun and clever pickup lines', icon: IoChatbubbleEllipsesOutline, url: 'https://play.google.com/store/apps/details?id=com.pickupline' },
   { name: 'Hot Job', desc: 'Find jobs that match you', icon: IoBriefcaseOutline, url: 'https://play.google.com/store/apps/details?id=com.hotjob' },
@@ -36,7 +39,7 @@ export default function OurAppsPage() {
       <PageHero
         eyebrow="Our apps"
         title="Thoughtfully made"
-        subtitle="More apps from the team behind QR Vault, all on Google Play."
+        subtitle="Android apps built by Siddharth Gauri, all on Google Play."
       />
 
       <div className="mx-auto max-w-page px-6 py-16">

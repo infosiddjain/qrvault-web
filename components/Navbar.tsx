@@ -3,9 +3,9 @@
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
-import { IoMenu, IoClose, IoArrowForward } from 'react-icons/io5';
+import { IoMenu, IoClose, IoLogoGooglePlaystore } from 'react-icons/io5';
 import Logo from './Logo';
-import { NAV_LINKS } from './site';
+import { NAV_LINKS, PLAY_STORE_URL } from './site';
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -38,10 +38,15 @@ export default function Navbar() {
         </nav>
 
         <div className="hidden md:block">
-          <Link href="/our-apps" className="btn-gold !px-5 !py-2.5">
+          <a
+            href={PLAY_STORE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-gold !px-5 !py-2.5"
+          >
+            <IoLogoGooglePlaystore aria-hidden />
             Get the app
-            <IoArrowForward aria-hidden />
-          </Link>
+          </a>
         </div>
 
         <button
@@ -75,9 +80,15 @@ export default function Navbar() {
               {link.label}
             </Link>
           ))}
-          <Link href="/our-apps" className="btn-gold mt-3">
+          <a
+            href={PLAY_STORE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-gold mt-3"
+          >
+            <IoLogoGooglePlaystore aria-hidden />
             Get the app
-          </Link>
+          </a>
         </nav>
       )}
     </header>

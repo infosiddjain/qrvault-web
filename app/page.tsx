@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import type { IconType } from 'react-icons';
 import {
-  IoArrowForward,
   IoFlashOutline,
   IoLockClosedOutline,
   IoPhonePortraitOutline,
@@ -14,8 +13,10 @@ import {
   IoLockClosed,
   IoGlobeOutline,
   IoCheckmarkCircle,
+  IoLogoGooglePlaystore,
 } from 'react-icons/io5';
 import QrPattern from '@/components/QrPattern';
+import { PLAY_STORE_URL } from '@/components/site';
 
 const FEATURES: { icon: IconType; title: string; desc: string }[] = [
   { icon: IoFlashOutline, title: 'Create in seconds', desc: 'Combine names, phone numbers, links, Wi-Fi and notes into a single code.' },
@@ -98,10 +99,15 @@ export default function HomePage() {
               private ones with a password. Everything stays on your device.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <Link href="/our-apps" className="btn-gold">
+              <a
+                href={PLAY_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-gold"
+              >
+                <IoLogoGooglePlaystore aria-hidden />
                 Get the app
-                <IoArrowForward aria-hidden />
-              </Link>
+              </a>
               <Link href="/about-us" className="btn-outline">
                 Learn more
               </Link>
@@ -177,10 +183,15 @@ export default function HomePage() {
             <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-soft md:text-base">
               Download QR Vault and create your first code in under a minute.
             </p>
-            <Link href="/our-apps" className="btn-gold mt-8">
-              View our apps
-              <IoArrowForward aria-hidden />
-            </Link>
+            <a
+              href={PLAY_STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-gold mt-8"
+            >
+              <IoLogoGooglePlaystore aria-hidden />
+              Get it on Google Play
+            </a>
           </div>
         </div>
       </section>
