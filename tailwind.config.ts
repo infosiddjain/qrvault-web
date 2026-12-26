@@ -16,9 +16,9 @@ const config: Config = {
         goldLight: '#E8CF9A',
         onGold: '#1A1406',
         text: '#F4F1EA',
-        soft: '#A9ACB6',
-        muted: '#6E7280',
-        danger: '#E5736B',
+        soft: '#B4B7C1',
+        muted: '#959AA8',
+        danger: '#EC8079',
       },
       fontFamily: {
         sans: ['var(--font-sans)', 'system-ui', 'sans-serif'],

@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og';
 
-export const alt = 'QR Vault: create and password-protect your QR codes';
+export const alt = 'QR Vault: password-protected QR code maker';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -22,10 +22,10 @@ export default function OpengraphImage() {
         <div style={{ display: 'flex', flexDirection: 'column', maxWidth: 680 }}>
           <div style={{ fontSize: 30, color: '#D4B06A', letterSpacing: 4 }}>QR VAULT</div>
           <div style={{ marginTop: 28, fontSize: 68, fontWeight: 700, lineHeight: 1.1 }}>
-            Create and password-protect your QR codes
+            QR codes that need a password to open
           </div>
           <div style={{ marginTop: 28, fontSize: 30, color: '#A9ACB6' }}>
-            Private by design. Stored only on your device.
+            Encrypted on your phone. No account.
           </div>
         </div>
         <svg width="300" height="300" viewBox="0 0 64 64">

@@ -13,28 +13,25 @@ const display = Playfair_Display({
 });
 
 const DESCRIPTION =
-  'QR Vault lets you create, organise and password-protect your QR codes. Public or private, stored only on your device.';
+  'Lock a QR code with a password. QR Vault encrypts private codes on your phone, works offline to create them, and needs no account.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'QR Vault | Create and password-protect your QR codes',
+    default: 'QR Vault | Password-protected QR code maker',
     template: `%s | ${SITE_NAME}`,
   },
   description: DESCRIPTION,
   applicationName: SITE_NAME,
   keywords: [
-    'QR code generator',
     'password protected QR code',
-    'private QR code',
-    'QR code maker',
-    'Wi-Fi QR code',
-    'contact QR code',
-    'offline QR code app',
+    'QR code with password',
+    'private QR code generator',
+    'secure QR maker offline',
   ],
   alternates: { canonical: '/' },
   openGraph: {
-    title: 'QR Vault | Create and password-protect your QR codes',
+    title: 'QR Vault | Password-protected QR code maker',
     description: DESCRIPTION,
     url: '/',
     siteName: SITE_NAME,
@@ -43,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'QR Vault | Create and password-protect your QR codes',
+    title: 'QR Vault | Password-protected QR code maker',
     description: DESCRIPTION,
   },
   robots: {

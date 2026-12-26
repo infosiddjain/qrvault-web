@@ -44,7 +44,7 @@ export default function ContactUsPage() {
       />
 
       <div className="mx-auto max-w-page px-6 py-16">
-        <div className="grid gap-8 md:grid-cols-[1fr_1.3fr]">
+        <div className="grid grid-cols-[minmax(0,1fr)] gap-8 md:grid-cols-[1fr_1.3fr]">
           <div className="space-y-3">
             {CONTACT_OPTIONS.map(({ icon: Icon, label, value, href, external }) => (
               <a

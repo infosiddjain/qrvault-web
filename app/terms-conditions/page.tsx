@@ -17,15 +17,15 @@ const SECTIONS = [
   },
   {
     title: 'Use of the app',
-    body: 'You may use this app to create, view, and manage QR barcodes for personal or business purposes, provided such use is lawful.',
+    body: 'You may use the app and this website to create, view, share and open QR codes for personal or business purposes, provided such use is lawful.',
   },
   {
     title: 'User responsibility',
-    body: 'You are solely responsible for the content you encode into barcodes and for any password you set. We are not responsible for lost passwords or data loss due to device issues, app deletion, or storage clearing.',
+    body: 'You are responsible for the content of your codes, for the passwords you set and for whom you share them with. A lost password cannot be recovered. Data is kept only on your device, so uninstalling the app, clearing its storage or losing the phone deletes it. Reminders can arrive late or be blocked by the phone, so do not rely on them for anything critical.',
   },
   {
     title: 'Prohibited use',
-    body: 'You agree not to use this app to store or distribute illegal, harmful, or infringing content.',
+    body: 'You agree not to use this app to store or distribute illegal, harmful or infringing content, or to mislead people into scanning a code.',
   },
   {
     title: 'Limitation of liability',

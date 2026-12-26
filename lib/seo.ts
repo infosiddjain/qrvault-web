@@ -7,7 +7,7 @@ const SHARE_IMAGE = {
   url: '/opengraph-image',
   width: 1200,
   height: 630,
-  alt: 'QR Vault: create and password-protect your QR codes',
+  alt: 'QR Vault: password-protected QR code maker',
 };
 
 export function pageMetadata({

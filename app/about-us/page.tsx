@@ -35,11 +35,12 @@ export default function AboutUsPage() {
             QR Vault helps you create, organise and securely keep your QR codes
             in one place. Whether you&apos;re sharing contact details, Wi-Fi
             access or private notes, you can make a code in seconds and lock it
-            with a password whenever it needs extra privacy.
+            with a password whenever it needs extra privacy. A locked code is
+            encrypted, so a scan alone reveals nothing.
           </p>
           <p>
-            We built it around simplicity, speed and privacy. No accounts, no
-            servers, no tracking. Everything stays on your device.
+            We built it around simplicity, speed and privacy. No accounts, no ads
+            and no tracking. What you save stays on your phone.
           </p>
         </div>
 

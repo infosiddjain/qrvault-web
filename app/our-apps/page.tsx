@@ -23,7 +23,7 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const APPS: { name: string; desc: string; icon: IconType; url: string }[] = [
-  { name: 'QR Vault', desc: 'Create, organise and password-protect your QR codes', icon: IoQrCodeOutline, url: PLAY_STORE_URL },
+  { name: 'QR Vault', desc: 'QR codes locked with a password', icon: IoQrCodeOutline, url: PLAY_STORE_URL },
   { name: 'Silent Reminder', desc: 'Silent reminders with vibration alerts', icon: IoNotificationsOutline, url: 'https://play.google.com/store/apps/details?id=com.silentreminder' },
   { name: 'Pickup VibeLines', desc: 'Fun and clever pickup lines', icon: IoChatbubbleEllipsesOutline, url: 'https://play.google.com/store/apps/details?id=com.pickupline' },
   { name: 'Hot Job', desc: 'Find jobs that match you', icon: IoBriefcaseOutline, url: 'https://play.google.com/store/apps/details?id=com.hotjob' },

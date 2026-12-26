@@ -19,17 +19,17 @@ import QrPattern from '@/components/QrPattern';
 import { PLAY_STORE_URL } from '@/components/site';
 
 const FEATURES: { icon: IconType; title: string; desc: string }[] = [
-  { icon: IoFlashOutline, title: 'Create in seconds', desc: 'Combine names, phone numbers, links, Wi-Fi and notes into a single code.' },
-  { icon: IoLockClosedOutline, title: 'Password protection', desc: 'Lock sensitive codes so only you can open them inside the app.' },
-  { icon: IoPhonePortraitOutline, title: 'Stored on-device', desc: 'Nothing is uploaded. Your vault lives only on your phone.' },
-  { icon: IoShareSocialOutline, title: 'Share as an image', desc: 'Send any public code as a crisp, high-resolution PNG.' },
-  { icon: IoSearchOutline, title: 'Find it fast', desc: 'Search by title and filter by public or private in a tap.' },
-  { icon: IoLayersOutline, title: 'Smart encoding', desc: 'Single links, phones and emails open directly in any camera app.' },
+  { icon: IoFlashOutline, title: 'Made for real use', desc: 'Wi-Fi codes connect, contact codes save, links open. Any phone camera can read them.' },
+  { icon: IoLockClosedOutline, title: 'The QR itself is locked', desc: 'Private contents are encrypted with AES-256 before they become a QR code.' },
+  { icon: IoPhonePortraitOutline, title: 'Stored on-device', desc: 'Codes and journal entries are kept on your phone, not in an account.' },
+  { icon: IoShareSocialOutline, title: 'Share without the app', desc: 'Whoever scans a locked QR types the password in their browser. Nothing to install.' },
+  { icon: IoSearchOutline, title: 'Codes you use daily', desc: 'Pin a gym pass or office Wi-Fi to Today, or get a reminder that opens it.' },
+  { icon: IoLayersOutline, title: 'A daily question', desc: 'Answer one new question before midnight and keep a private journal and streak.' },
 ];
 
 const STEPS = [
   { icon: IoCreateOutline, title: 'Add your details', desc: 'Pick field types and fill them in. Give your code a title.' },
-  { icon: IoShieldCheckmarkOutline, title: 'Choose visibility', desc: 'Keep it public, or lock it with a password of your choice.' },
+  { icon: IoShieldCheckmarkOutline, title: 'Choose visibility', desc: 'Leave it public, or lock it with a password only you decide who gets.' },
   { icon: IoQrCodeOutline, title: 'Scan or share', desc: 'Open it from your vault any time, or share it as an image.' },
 ];
 
@@ -90,13 +90,13 @@ export default function HomePage() {
               Private by design
             </span>
             <h1 className="mt-7 font-display text-5xl font-semibold leading-[1.05] tracking-tight text-text md:text-6xl">
-              Your QR codes,
+              QR codes that need
               <br />
-              <span className="italic text-gold">beautifully</span> kept.
+              a <span className="italic text-gold">password</span>.
             </h1>
             <p className="mt-6 max-w-lg text-base leading-relaxed text-soft md:text-lg">
-              Create QR codes for contact details, Wi-Fi, links and notes. Lock the
-              private ones with a password. Everything stays on your device.
+              Lock Wi-Fi details, contacts, links or notes inside a QR code. Whoever scans it
+              sees nothing until they enter your password.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <a
@@ -113,7 +113,7 @@ export default function HomePage() {
               </Link>
             </div>
             <ul className="mt-10 flex flex-wrap gap-x-6 gap-y-2 text-sm text-soft">
-              {['No account needed', 'Works offline', 'Free to use'].map(t => (
+              {['No account needed', 'Create codes offline', 'Free to use'].map(t => (
                 <li key={t} className="inline-flex items-center gap-2">
                   <IoCheckmarkCircle className="text-gold" aria-hidden />
                   {t}

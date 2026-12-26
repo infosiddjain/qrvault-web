@@ -35,12 +35,11 @@ export default function Footer() {
           <div>
             <Logo />
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-soft">
-              Create, organise and password-protect your QR codes in one quiet,
-              private app.
+              QR codes that need a password to open, made and kept on your phone.
             </p>
             <p className="mt-5 inline-flex items-center gap-2 text-xs text-muted">
               <IoShieldCheckmarkOutline className="text-gold" aria-hidden />
-              No accounts. No tracking. On-device only.
+              No accounts. No ads. No tracking.
             </p>
           </div>
 

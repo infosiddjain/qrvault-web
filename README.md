@@ -9,6 +9,7 @@ and legal pages for QR Vault.
 - `/about-us` — About us
 - `/our-apps` — Our apps
 - `/contact-us` — Contact us (with working form UI)
+- `/open` — Opens locked QR codes in the browser (the app encodes this URL, do not move it)
 - `/privacy-policy` — Privacy policy
 - `/terms-conditions` — Terms & conditions
 
@@ -49,7 +50,5 @@ components/
 
 ## Notes
 
-- The contact form in `components/ContactForm.tsx` currently only simulates
-  submission on the client. Wire it up to a real backend (an API route,
-  Formspree, Resend, etc.) before going to production.
+- The contact form needs `HUB_KEY` in the environment (see `app/actions/contact.ts`).
 - Brand colors live in `tailwind.config.ts` under `theme.extend.colors`.

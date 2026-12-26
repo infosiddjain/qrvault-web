@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: 'QR Vault',
     short_name: 'QR Vault',
-    description: 'Create, organise and password-protect your QR codes.',
+    description: 'Make QR codes that need a password to open.',
     start_url: '/',
     display: 'standalone',
     background_color: '#0B0C10',
